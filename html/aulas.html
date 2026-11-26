@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda JavaScript com aulas, exemplos e exercícios práticos.">
+    <title>Aulas de JavaScript - JS Academy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/aulas.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <nav class="navegacao conteiner" aria-label="Navegação principal">
+            <a class="logo" href="index.html">
+                <img src="../img/Logo principal.png" alt="JS Academy - JavaScript do zero">
+            </a>
+            <a class="botao botao-pequeno" href="index.html">Voltar ao início</a>
+        </nav>
+    </header>
+
+    <main class="conteiner pagina-aulas">
+        <section class="cabecalho-aulas">
+            <p class="etiqueta">SUA JORNADA EM JAVASCRIPT</p>
+            <h1>Aprenda praticando</h1>
+            <p>Escolha um módulo, estude a aula e pratique no seu ritmo. Seu progresso fica salvo neste dispositivo.</p>
+            <div class="progresso-curso">
+                <div class="progresso-texto">
+                    <span id="texto-progresso">0 de 15 aulas concluídas</span>
+                    <span id="percentual-progresso">0%</span>
+                </div>
+                <progress id="barra-progresso" max="15" value="0" aria-label="Progresso do curso"></progress>
+            </div>
+        </section>
+
+        <p id="aviso-app" class="aviso-app" role="status" aria-live="polite" hidden></p>
+
+        <div class="layout-aulas">
+            <aside class="painel-aulas">
+                <h2>Módulos</h2>
+                <nav id="lista-modulos" class="lista-modulos" aria-label="Módulos do curso"></nav>
+                <hr>
+                <h2 id="titulo-lista-aulas">Aulas</h2>
+                <nav id="lista-aulas" class="lista-aulas" aria-label="Aulas do módulo selecionado"></nav>
+            </aside>
+
+            <section id="conteudo-aula" class="conteudo-aula" aria-live="polite">
+                <p>Carregando aula...</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="conteiner">
+            <p>JS Academy · Projeto de Desenvolvimento de Software Multiplataforma · 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
